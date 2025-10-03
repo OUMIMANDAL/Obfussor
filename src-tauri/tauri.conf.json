@@ -4,9 +4,9 @@
   "version": "0.1.0",
   "identifier": "com.c0d3h01.obfucc",
   "build": {
-    "beforeDevCommand": "bun run start",
-    "devUrl": "http://localhost:1420",
-    "beforeBuildCommand": "bun run build",
+    "beforeDevCommand": "npm run start",
+    "devUrl": "http://localhost:56939",
+    "beforeBuildCommand": "npm run build",
     "frontendDist": "../dist/obfucc/browser"
   },
   "app": {
