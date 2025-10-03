@@ -1,10 +1,11 @@
 # Summary
 
-[Introduction](introduction.md)
-
-## Getting Started
+- [Introduction](introduction.md)
+- [Intro](intro.md)  # optional if kept separate
 - [Installation](installation.md)
 - [Building](building.md)
-
-## Contributing
-- [Contributing Guide](contributing.md)
+- [Usage](usage.md)
+- [Features](features.md)
+- [Contributing](contributing.md)
+- [License](license.md)
+- [Chapter 1](chapter_1.md)  # optional

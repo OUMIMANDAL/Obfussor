@@ -13,5 +13,6 @@ This guide explains how to build Obfussor from source.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/OUMIMANDAL/Obfussor.git
+git clone https://github.com/matrixbytes/Obfussor
+
 cd Obfussor

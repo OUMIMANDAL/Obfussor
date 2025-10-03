@@ -8,7 +8,8 @@
 
 ## Steps
 ```bash
-git clone https://github.com/OUMIMANDAL/Obfussor.git
+git clone https://github.com/matrixbytes/Obfussor
+
 cd Obfussor
 cargo build
 npm install

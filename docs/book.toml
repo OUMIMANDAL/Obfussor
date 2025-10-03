@@ -1,0 +1,10 @@
+[book]
+title = "Obfussor Documentation"
+author = "MatrixBytes"
+language = "en"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "light"

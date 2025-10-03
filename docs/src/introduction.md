@@ -1,13 +1,26 @@
-# Introduction
+# Introduction to Obfussor
 
-Welcome to **Obfussor**, a lightweight tool designed to simplify and automate code obfuscation. This project helps developers protect their code by transforming it into a version that is functionally identical but difficult to read or reverse-engineer.
+## What is Obfussor?
+Obfussor is an open-source Rust + Tauri project designed to make code obfuscation simple, efficient, and secure.  
+It helps developers safeguard their code against reverse engineering while keeping the workflow smooth.
+
+## Why Obfussor?
+- Reverse engineering of source code can expose intellectual property.
+- Existing obfuscation tools are often complex or platform-specific.
+- Obfussor provides a **cross-platform, developer-friendly, and fast** solution.
 
 ## Key Features
-- Easy-to-use CLI interface.
-- Supports multiple programming languages.
-- Configurable obfuscation levels.
-- Maintains original code functionality.
-- Open-source and community-driven.
+- 🔒 Strong obfuscation algorithms  
+- ⚡ Built in Rust for performance and safety  
+- 🖥 Cross-platform desktop app with Tauri  
+- 🌐 Easy-to-use interface  
 
-Obfussor is ideal for developers who want to safeguard intellectual property, enhance code security, and experiment with automated code transformations.
+## How it Works
+Obfussor takes your input code, applies multiple layers of obfuscation, and outputs a protected version.  
+This helps prevent attackers from easily understanding or reusing your code.
 
+## Getting Started
+To set up and use Obfussor, please check the [README.md](./README.md) for installation and usage instructions.
+
+## Contributions
+We welcome contributions! Check out [CONTRIBUTING.md](./CONTRIBUTING.md) to get started.  
